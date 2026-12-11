@@ -123,7 +123,7 @@ if (catalog && searchInput && categorySelect && categoryChips && bookGrid) {
     const dots = hasReel ?
       '<div class="book-media-dots" role="group" aria-label="Mídias de ' + title + '">' +
       '<button type="button" class="book-media-dot is-active" data-media-dot="0" aria-label="Ver capa"></button>' +
-      '<button type="button" class="book-media-dot" data-media-dot="1" aria-label="Ver reel no Instagram"></button>' +
+      '<button type="button" class="book-media-dot" data-media-dot="1" aria-label="Ver reel"></button>' +
       '</div>' : "";
     return '<article class="book-card">' +
       '<div class="book-media' + (hasReel ? ' has-reel' : '') + '" data-media>' +
@@ -185,27 +185,40 @@ if (catalog && searchInput && categorySelect && categoryChips && bookGrid) {
     searchInput.focus();
   });
 
+  function sizeReelFrame(frame) {
+    const width = frame.clientWidth;
+    if (!width) return;
+    const factor = frame.dataset.reelUrl.includes("/p/") ? 1.3 : 1.78;
+    frame.style.height = Math.round(170 + width * factor) + "px";
+  }
+
   function loadReel(media) {
     const reel = media.querySelector("[data-reel]");
     if (!reel || reel.dataset.loaded === "true") return;
     reel.dataset.loaded = "true";
     const url = reel.dataset.reel;
-    const blockquote = document.createElement("blockquote");
-    blockquote.className = "instagram-media";
-    blockquote.setAttribute("data-instgrm-permalink", url);
-    blockquote.setAttribute("data-instgrm-version", "14");
-    const link = document.createElement("a");
-    link.href = url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    link.textContent = "Ver no Instagram";
-    blockquote.appendChild(link);
+    const frame = document.createElement("iframe");
+    frame.className = "book-reel-frame";
+    frame.dataset.reelUrl = url;
+    frame.src = url.replace(/\/?$/, "/") + "embed/";
+    frame.title = "Reel do livro no Instagram";
+    frame.loading = "lazy";
+    frame.allowFullscreen = true;
+    frame.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture");
+    frame.setAttribute("scrolling", "no");
+    frame.addEventListener("load", () => sizeReelFrame(frame));
     reel.textContent = "";
-    reel.appendChild(blockquote);
-    if (window.instgrm && window.instgrm.Embeds && typeof window.instgrm.Embeds.process === "function") {
-      window.instgrm.Embeds.process();
-    }
+    reel.appendChild(frame);
+    sizeReelFrame(frame);
   }
+
+  let reelResizeTimer;
+  window.addEventListener("resize", () => {
+    clearTimeout(reelResizeTimer);
+    reelResizeTimer = setTimeout(() => {
+      bookGrid.querySelectorAll(".book-reel-frame").forEach(sizeReelFrame);
+    }, 150);
+  });
 
   function showSlide(media, index) {
     const slides = media.querySelectorAll("[data-slide]");
