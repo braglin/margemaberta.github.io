@@ -35,38 +35,38 @@ const year = document.querySelector("#current-year");
 if (year) year.textContent = String(new Date().getFullYear());
 
 const books = [
-  { title: "O Alquimista", author: "Paulo Coelho", category: "Literatura Brasileira", href: "https://link.amazon/B0fd1gKy0", cover: "https://m.media-amazon.com/images/P/8584395768.01._SCLZZZZZZZ_SX500_.jpg", reel: "https://www.instagram.com/reel/DgK3EW6R1Qc/" },
-  { title: "O jogador", author: "Fiódor Dostoiévski", category: "Literatura Clássica", href: "https://link.amazon/B0hO2WnFI", publisher: "Principis", pages: "160 páginas", isbn: "9786550973551", cover: "https://m.media-amazon.com/images/I/71K9SUr-adL._SL1500_.jpg", copy: "Uma aposta nunca fica só na mesa. Em O jogador, Dostoiévski transforma o fascínio pelo acaso e a compulsão em um retrato psicológico intenso.", reel: "https://www.instagram.com/reel/DgKX5oVvidC/" },
-  { title: "Crime e Castigo — edição luxo, capa dura", author: "Fiódor Dostoiévski", category: "Literatura Clássica", href: "https://link.amazon/B03tskvTX", cover: "https://m.media-amazon.com/images/I/71T0vj22qyL._SL1200_.jpg", reel: "https://www.instagram.com/reel/Df4pafnopJb/" },
-  { title: "Grande sertão: veredas (Edição especial 70 anos)", author: "João Guimarães Rosa", category: "Literatura", href: "https://link.amazon/B0fHRi0MH", cover: "https://m.media-amazon.com/images/I/91mSqSRWh9L._SL1500_.jpg", reel: "https://www.instagram.com/reel/DgFUoUhIGsN/" },
-  { title: "Tabacaria", author: "Fernando Pessoa e Álvaro de Campos", category: "Literatura", href: "https://link.amazon/B0eqswz6j", cover: "https://m.media-amazon.com/images/I/61t6ZwnZnBL._SL1000_.jpg", reel: "https://www.instagram.com/reel/Df9fwpghaMc/" },
+  { title: "O Alquimista", author: "Paulo Coelho", category: "Literatura Brasileira", href: "https://link.amazon/B0fd1gKy0", cover: "https://m.media-amazon.com/images/P/8584395768.01._SCLZZZZZZZ_SX500_.jpg", reel: "https://www.instagram.com/reel/DgK3EW6R1Qc/", caption: "📖 O Alquimista, de Paulo Coelho, acompanha Santiago da Andaluzia ao deserto numa jornada que começa com um sonho e se transforma a cada encontro.\n\n💭 E você, está  seguindo o seu sonho? \n\n🔖Salve para voltar mais tarde!\n\n#Literatura #leitores #livros #frases #paulocoelho" },
+  { title: "O jogador", author: "Fiódor Dostoiévski", category: "Literatura Clássica", href: "https://link.amazon/B0hO2WnFI", publisher: "Principis", pages: "160 páginas", isbn: "9786550973551", cover: "https://m.media-amazon.com/images/I/71K9SUr-adL._SL1500_.jpg", copy: "Uma aposta nunca fica só na mesa. Em O jogador, Dostoiévski transforma o fascínio pelo acaso e a compulsão em um retrato psicológico intenso.", reel: "https://www.instagram.com/reel/DgKX5oVvidC/", caption: "🎲Uma aposta nunca fica só na mesa. \n\n📖Em *O jogador*, Fiódor Dostoiévski transforma o fascínio pelo acaso e a compulsão em um retrato psicológico intenso. \n\nEntre moeda, mesa e risco, o que o jogo promete — e o que cobra?" },
+  { title: "Crime e Castigo — edição luxo, capa dura", author: "Fiódor Dostoiévski", category: "Literatura Clássica", href: "https://link.amazon/B03tskvTX", cover: "https://m.media-amazon.com/images/I/71T0vj22qyL._SL1200_.jpg", reel: "https://www.instagram.com/reel/Df4pafnopJb/", caption: "Uma ideia pode justificar um crime? Em Crime e Castigo, Raskólnikov tenta acreditar que sim - até a culpa e a investigação abalarem as certezas que construiu.\n\nDostoiévski conduz o leitor por uma mente em conflito e por uma cidade marcada pela pobreza, pela indiferença e pela busca de sentido.\n\n#literatura #reflexão #leitura #livros #frasesinspiradoras" },
+  { title: "Grande sertão: veredas (Edição especial 70 anos)", author: "João Guimarães Rosa", category: "Literatura", href: "https://link.amazon/B0fHRi0MH", cover: "https://m.media-amazon.com/images/I/91mSqSRWh9L._SL1500_.jpg", reel: "https://www.instagram.com/reel/DgFUoUhIGsN/", caption: "📖 No vasto sertão de João Guimarães Rosa, amor, coragem e dilemas morais ganham dimensão épica. \n\nExplore Grande sertão: veredas.\n\n#literatura #reflexão #leitura #livros #frasesinspiradoras" },
+  { title: "Tabacaria", author: "Fernando Pessoa e Álvaro de Campos", category: "Literatura", href: "https://link.amazon/B0eqswz6j", cover: "https://m.media-amazon.com/images/I/61t6ZwnZnBL._SL1000_.jpg", reel: "https://www.instagram.com/reel/Df9fwpghaMc/", caption: "📖 O mundo lá fora, a vida por dentro. \n\nEm *Tabacaria*, Álvaro de Campos (heterónimo de Fernando Pessoa) alterna negação, sonhos e cenas cotidianas. \n\nEntre a rotina e o desejo de outra vida, Álvaro de Campos faz da inquietação uma experiência poética intensa.\n\n#literatura #reflexão #leitura #livros #frasesinspiradoras" },
   { title: "O conde de Monte Cristo: edição bolso de luxo (Clássicos Zahar)", author: "Alexandre Dumas", category: "Literatura Clássica", href: "https://link.amazon/B073PLJr9", cover: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81ZswN9PVPL._SL1500_.jpg" },
   { title: "Eu, Robô", author: "Isaac Asimov", category: "Ficção Científica", href: "https://link.amazon/B0hLa6GVB", cover: "https://m.media-amazon.com/images/I/61ooZHl+CTL._SY522_.jpg" },
   { title: "Os Irmãos Karamazov", author: "Fiódor Dostoiévski", category: "Literatura Clássica", href: "https://link.amazon/B08Z0e625", cover: "https://m.media-amazon.com/images/I/81yLmLYadkL._SY522_.jpg" },
-  { title: "Duna", author: "Frank Herbert", category: "Ficção Científica", href: "https://link.amazon/B03WcyuAm", cover: "https://m.media-amazon.com/images/I/81zN7udGRUL._SY522_.jpg", reel: "https://www.instagram.com/reel/DfUYl6So6FW/" },
-  { title: "Vidas Secas", author: "Graciliano Ramos", category: "Literatura Brasileira", href: "https://link.amazon/B02lsaAKw", cover: "https://m.media-amazon.com/images/I/61UQJAGf5hL._SY522_.jpg", reel: "https://www.instagram.com/reel/DfPR6jKo-XS/" },
-  { title: "A Morte de Ivan Ilitch", author: "Liev Tolstói", category: "Literatura Clássica", href: "https://link.amazon/B0aJaUIKF", cover: "https://m.media-amazon.com/images/I/61zgVBVoqqL._SY522_.jpg", reel: "https://www.instagram.com/reel/DfHrmRnRELM/" },
-  { title: "Dom Quixote de La Mancha", author: "Miguel de Cervantes", category: "Literatura Clássica", href: "https://link.amazon/B08LhTjQN", cover: "https://m.media-amazon.com/images/I/81XC3IE0biL._SY522_.jpg", reel: "https://www.instagram.com/reel/DfE9rBgR-ot/" },
-  { title: "A última carta", author: "Rebecca Yarros", category: "Romance", href: "https://link.amazon/B01VwTfCp", cover: "https://m.media-amazon.com/images/I/81NjNkmjBqL._SY522_.jpg", reel: "https://www.instagram.com/reel/DfARTNjxuBv/" },
-  { title: "A Biblioteca da Meia-Noite", author: "Matt Haig", category: "Literatura", href: "https://link.amazon/B00RsH1OR", cover: "https://m.media-amazon.com/images/I/61efXnGAjeL._AC_SX679_.jpg", reel: "https://www.instagram.com/reel/De2cMMyPhv4/" },
-  { title: "Manual de Epicteto", author: "Epicteto", category: "Filosofia", href: "https://link.amazon/B0jaBVrWE", cover: "https://m.media-amazon.com/images/I/41mn5iCCQsL._SY445_SX342_ML2_.jpg", reel: "https://www.instagram.com/p/Dey1GjMEffg/" },
-  { title: "Noites Brancas", author: "Fiódor Dostoiévski", category: "Literatura", href: "https://link.amazon/B0hu7zr4D", cover: "https://m.media-amazon.com/images/I/91WuvposcCL._AC_SL1500_.jpg", reel: "https://www.instagram.com/reel/DerrQK3xXJK/" },
+  { title: "Duna", author: "Frank Herbert", category: "Ficção Científica", href: "https://link.amazon/B03WcyuAm", cover: "https://m.media-amazon.com/images/I/81zN7udGRUL._SY522_.jpg", reel: "https://www.instagram.com/reel/DfUYl6So6FW/", caption: "📖 Em Duna, o deserto não é só cenário: é um mundo que exige atenção, leitura e resistência.\n\n💭 Se você pudesse ver o seu futuro, tentaria mudar algo? Ou a beleza da vida está justamente em não controlarmos o nosso destino?\n\n🔖 Salve esse post para voltar mais tarde!\n\n#Literatura #Livros #reflexão #frasesinspiradoras #leitura" },
+  { title: "Vidas Secas", author: "Graciliano Ramos", category: "Literatura Brasileira", href: "https://link.amazon/B02lsaAKw", cover: "https://m.media-amazon.com/images/I/61UQJAGf5hL._SY522_.jpg", reel: "https://www.instagram.com/reel/DfPR6jKo-XS/", caption: "📖 Em Vidas Secas, a seca não é o cenário: ela determina o que uma família pode fazer, imaginar e esperar.\n\nGraciliano Ramos transforma silêncio em forma e paisagem em força. Um romance breve, duro e preciso sobre a dignidade que persiste quando quase tudo é negado.\n\n💭 Qual personagem ficou em você?\n\n🔖 Salve esse post para sua próxima leitura.\n\n#livros #literatura #reflexão #frasesinspiradoras #leitura" },
+  { title: "A Morte de Ivan Ilitch", author: "Liev Tolstói", category: "Literatura Clássica", href: "https://link.amazon/B0aJaUIKF", cover: "https://m.media-amazon.com/images/I/61zgVBVoqqL._SY522_.jpg", reel: "https://www.instagram.com/reel/DfHrmRnRELM/", caption: "A vida de Ivan Ilitch parecia correta aos olhos de todos. Mas, diante da morte, surge uma pergunta que nenhuma posição social consegue calar: ele viveu como devia?\r\n\r\nEm A Morte de Ivan Ilitch, Liev Tolstói transforma a doença em um confronto com as convenções, o medo e o valor de uma \r\nexistência inteira.\r\n\r\nUm clássico breve, direto e perturbador — daqueles que continuam ecoando depois da última página.\r\n\r\n🔖Salve para ler e conte: o que faz uma vida ser realmente vivida?\n\n\r\n#livros #literatura #reflexão #leitura #frasesinspiradoras" },
+  { title: "Dom Quixote de La Mancha", author: "Miguel de Cervantes", category: "Literatura Clássica", href: "https://link.amazon/B08LhTjQN", cover: "https://m.media-amazon.com/images/I/81XC3IE0biL._SY522_.jpg", reel: "https://www.instagram.com/reel/DfE9rBgR-ot/", caption: "📖 DOM QUIXOTE | Miguel de Cervantes 🐎\n\n✨ E se a verdadeira loucura fosse deixar de sonhar?\n\nDom Quixote é muito mais do que uma história sobre um homem que perdeu a razão. É uma reflexão atemporal sobre nossos sonhos, nossas ilusões e a coragem de acreditar em algo, mesmo quando o mundo inteiro discorda.\n\n💭 E você? Prefere enxergar o mundo como ele é ou como poderia ser?\n\n🔖 Salve este post para sua próxima leitura e compartilhe com alguém que ainda acredita em sonhos impossíveis.\n\n#reflexão #literatura #leitura #livros #frasesinspiradoras" },
+  { title: "A última carta", author: "Rebecca Yarros", category: "Romance", href: "https://link.amazon/B01VwTfCp", cover: "https://m.media-amazon.com/images/I/81NjNkmjBqL._SY522_.jpg", reel: "https://www.instagram.com/reel/DfARTNjxuBv/", caption: "💌 Uma promessa pode nascer do luto e abrir caminho para novos laços, esperança e recomeços. A Última Carta, de Rebecca Yarros, é uma história sobre cuidar de quem ficou e encontrar um futuro possível, mesmo depois da perda.\n\nVocê leria? 📚\n\n#reflexão #literatura #leitura #livros #frasesinspiradoras" },
+  { title: "A Biblioteca da Meia-Noite", author: "Matt Haig", category: "Literatura", href: "https://link.amazon/B00RsH1OR", cover: "https://m.media-amazon.com/images/I/61efXnGAjeL._AC_SX679_.jpg", reel: "https://www.instagram.com/reel/De2cMMyPhv4/", caption: "Entre todas as vidas que poderíamos viver, o que, nesta, ainda merece ser descoberto?\n\nEm A Biblioteca da Meia-Noite, Matt Haig nos convida a olhar de novo para as escolhas, os arrependimentos e as possibilidades que continuam abertas.\n\nE você: que pequeno detalhe deste universo faria você escolher ficar?\n\n#reflexão #literatura #leitura #livros #frasesinspiradoras" },
+  { title: "Manual de Epicteto", author: "Epicteto", category: "Filosofia", href: "https://link.amazon/B0jaBVrWE", cover: "https://m.media-amazon.com/images/I/41mn5iCCQsL._SY445_SX342_ML2_.jpg", reel: "https://www.instagram.com/p/Dey1GjMEffg/", caption: "Entre o que depende de nós e o que escapa ao nosso controle, existe um espaço decisivo: a maneira como escolhemos viver.\r\n\r\nNo Manual de Epicteto, a filosofia deixa de ser teoria distante e vira exercício cotidiano de lucidez, liberdade interior e serenidade.\r\n\r\nQual dessas ideias você precisa levar para a sua semana? Salve para reler. 📖\r\n\r\nAs cinco citações vêm do Encheirídion; os capítulos estão indicados nas lâminas.\r\n\r\n#livros #livro #literatura #reflexao #frasedodia" },
+  { title: "Noites Brancas", author: "Fiódor Dostoiévski", category: "Literatura", href: "https://link.amazon/B0hu7zr4D", cover: "https://m.media-amazon.com/images/I/91WuvposcCL._AC_SL1500_.jpg", reel: "https://www.instagram.com/reel/DerrQK3xXJK/", caption: "Um minuto de felicidade pode iluminar uma vida inteira?\n\nEm Noite Brancas, Dostoiévski conduz um sonhador solitário por encontros breves, esperanças e um amor que talvez exista tanto no coração quanto na imaginação.\n\n#reflexão #literatura #livros #frasesinspiradoras #frasesereflexões" },
   { title: "A estranha na cama", author: "Raphael Montes", category: "Literatura Erotica", href: "https://link.amazon/B09ki0yqb", cover: "https://m.media-amazon.com/images/I/71YSm7ehYqL._AC_UF1000,1000_QL80_FMwebp_.jpg" },
-  { title: "A metamorfose", author: "Franz Kafka", category: "Literatura Clássica", href: "https://link.amazon/B0abFnOI1", cover: "https://m.media-amazon.com/images/I/71neJqQwTjL._SL1144_.jpg", reel: "https://www.instagram.com/reel/DejtD4ixyHM/" },
-  { title: "Verity", author: "Colleen Hoover", category: "Policial, Suspense e Mistério", href: "https://link.amazon/B03PprFcv", cover: "https://m.media-amazon.com/images/I/51ABRx3d7GL._SY445_SX342_ML2_.jpg", reel: "https://www.instagram.com/reel/DekNjJsoi-a/" },
+  { title: "A metamorfose", author: "Franz Kafka", category: "Literatura Clássica", href: "https://link.amazon/B0abFnOI1", cover: "https://m.media-amazon.com/images/I/71neJqQwTjL._SL1144_.jpg", reel: "https://www.instagram.com/reel/DejtD4ixyHM/", caption: "O que mais te assusta: a transformação ou o isolamento?\n\n#reflexão #literatura #frasesinspiradoras #livros #leitura" },
+  { title: "Verity", author: "Colleen Hoover", category: "Policial, Suspense e Mistério", href: "https://link.amazon/B03PprFcv", cover: "https://m.media-amazon.com/images/I/51ABRx3d7GL._SY445_SX342_ML2_.jpg", reel: "https://www.instagram.com/reel/DekNjJsoi-a/", caption: "Até onde você iria para proteger seus segredos mais obscuros? \n\nE o mais importante: você realmente conhece a pessoa que dorme ao seu lado?\n\n#reflexão #literatura #leitura #livros #leitores" },
   { title: "O Pequeno Príncipe", author: "Antoine de Saint-Exupéry", category: "Fantasia", href: "https://link.amazon/B09oz4h6K", cover: "https://m.media-amazon.com/images/I/41RO433P6VL._SX342_SY445_ML2_.jpg" },
-  { title: "Meditações", author: "Marco Aurélio", category: "Filosofia", href: "https://a.co/d/04a1Z5AQ", cover: "https://m.media-amazon.com/images/I/41dSunJl10L._SY445_SX342_QL70_ML2_.jpg", reel: "https://www.instagram.com/reel/DeRq9psRi3z/" },
+  { title: "Meditações", author: "Marco Aurélio", category: "Filosofia", href: "https://a.co/d/04a1Z5AQ", cover: "https://m.media-amazon.com/images/I/41dSunJl10L._SY445_SX342_QL70_ML2_.jpg", reel: "https://www.instagram.com/reel/DeRq9psRi3z/", caption: "O universo é transformação; a vida é opinião.\n\nEm Meditações, Marco Aurélio escreve sobre o tempo, as mudanças e a vida. Estas notas antigas continuam abrindo perguntas sobre a forma como vivemos.\n\nQual dessas ideias ficou com você?\n\nMargem Aberta - Frases que ficam, Livros que continuam.\n\nLink na bio.\n\n#meditações #leitura #frasesinspiradoras  #reflexão #leitores" },
   { title: "Dom Casmurro", author: "Machado de Assis", category: "Literatura Brasileira", href: "https://link.amazon/B0aKjViIF", cover: "https://m.media-amazon.com/images/I/713toqhfH8L._SY385_.jpg" },
   { title: "1984", author: "George Orwell", category: "Ficção Científica Distópico", href: "https://link.amazon/B0gCU2gpV", cover: "https://m.media-amazon.com/images/I/61hAKXNgRpL._SY385_.jpg" },
-  { title: "A Sociedade do Anel", author: "J. R. R. Tolkien", category: "Fantasia", href: "https://link.amazon/B0b03XCgX", cover: "https://m.media-amazon.com/images/I/81hCVEC0ExL._SY466_.jpg", reel: "https://www.instagram.com/reel/DeT4z18o-4I/" },
-  { title: "A Arte da Guerra", author: "Sun Tzu", category: "Literatura Clássica", href: "https://link.amazon/B03iYtUzS", publisher: "Editora Garnier", pages: "80 páginas", isbn: "9786584956230", cover: "https://http2.mlstatic.com/D_NQ_NP_764775-MLA117883296963_092026-O.webp", copy: "Um tratado milenar sobre estratégia: vencer sem lutar, conhecer a si mesmo e ao adversário, e transformar inteligência em vitória.", reel: "https://www.instagram.com/reel/DgiDxnIsDjz/" },
+  { title: "A Sociedade do Anel", author: "J. R. R. Tolkien", category: "Fantasia", href: "https://link.amazon/B0b03XCgX", cover: "https://m.media-amazon.com/images/I/81hCVEC0ExL._SY466_.jpg", reel: "https://www.instagram.com/reel/DeT4z18o-4I/", caption: "Em O Senhor dos Anéis - A Sociedade do Anel, aprendemos que você não precisa de uma posição de poder ou status para fazer a diferença. Pequenos atos de coragem cotidiana podem mudar o rumo da nossa história.\n\nE você, tem tido coragem de fazer o que precisa ser feito?\n\n#leitores #reflexão #literatura #frasedodia #frasesinspiradoras" },
+  { title: "A Arte da Guerra", author: "Sun Tzu", category: "Literatura Clássica", href: "https://link.amazon/B03iYtUzS", publisher: "Editora Garnier", pages: "80 páginas", isbn: "9786584956230", cover: "https://http2.mlstatic.com/D_NQ_NP_764775-MLA117883296963_092026-O.webp", copy: "Um tratado milenar sobre estratégia: vencer sem lutar, conhecer a si mesmo e ao adversário, e transformar inteligência em vitória.", reel: "https://www.instagram.com/reel/DgiDxnIsDjz/", caption: "A suprema arte da guerra é derrotar o inimigo sem lutar.\n\nSun Tzu escreveu há mais de 2.500 anos — e cada frase continua valendo para as batalhas de hoje: as que lutamos com os outros, e as que lutamos com a gente mesmo.\n\nComenta QUERO que eu te mando o link do livro na DM.\n\nSegue @margemaberta — frases que ficam, livros que continuam.\n\nMusic: All The Tea In China by Shane Ivers - https://www.silvermansound.com\n\n#AArteDaGuerra #livros #leitores #literatura #frasesinspiradoras #reflexão" },
   { title: "A hora da estrela — Edição comemorativa", author: "Clarice Lispector", category: "Literatura Brasileira", href: "https://link.amazon/B05MSEpUW", publisher: "Rocco", pages: "88 páginas", isbn: "9786555320350", cover: "https://m.media-amazon.com/images/I/51BofHhKUEL._AC_SL1500_.jpg", copy: "Macabéa, 19 anos, datilógrafa alagoana no Rio, quase invisível para o mundo — até que, na hora da morte, ela enfim se vê. Último livro publicado em vida por Clarice Lispector." },
-  { title: "Cem anos de solidão", author: "Gabriel García Márquez", category: "Literatura Clássica", href: "https://link.amazon/B0hTfFWY1", publisher: "Record", pages: "448 páginas", isbn: "9788501012074", cover: "https://m.media-amazon.com/images/I/515cVYLIP9L._AC_SL1500_.jpg", copy: "Macondo, uma aldeia fundada pela família Buendía, e cem anos de uma estirpe — guerras, amores, profecias, chuvas e esquecimento — em que o fantástico acontece como se fosse cotidiano. Nobel de Literatura 1982.", reel: "https://www.instagram.com/reel/DgqnYZRO-0y/" },
-  { title: "Os miseráveis", author: "Victor Hugo (texto adaptado de Júlio Emílio Braz)", category: "Literatura Clássica", href: "https://link.amazon/B04B2ZwDa", publisher: "Principis", pages: "208 páginas", isbn: "9786555520811", cover: "https://m.media-amazon.com/images/I/41tVmaj+ffL._AC_SL1500_.jpg", copy: "Jean Valjean, um ex-presidiário em busca de redenção, o bispo que lhe dá uma segunda chance, Cosette, Javert, Gavroche e as barricadas de Paris — um romance sobre miséria, compaixão e justiça.", reel: "https://www.instagram.com/reel/DgvpTYGMqzz/" },
+  { title: "Cem anos de solidão", author: "Gabriel García Márquez", category: "Literatura Clássica", href: "https://link.amazon/B0hTfFWY1", publisher: "Record", pages: "448 páginas", isbn: "9788501012074", cover: "https://m.media-amazon.com/images/I/515cVYLIP9L._AC_SL1500_.jpg", copy: "Macondo, uma aldeia fundada pela família Buendía, e cem anos de uma estirpe — guerras, amores, profecias, chuvas e esquecimento — em que o fantástico acontece como se fosse cotidiano. Nobel de Literatura 1982.", reel: "https://www.instagram.com/reel/DgqnYZRO-0y/", caption: "Muitos anos depois, diante do pelotão de fuzilamento, o Coronel Aureliano Buendía havia de recordar aquela tarde remota em que seu pai o levou para conhecer o gelo.\n\nÉ assim que começa Cem anos de solidão — com uma das aberturas mais famosas da literatura.\n\nEm Macondo, uma aldeia fundada pela família Buendía, o fantástico acontece como se fosse cotidiano: chove por quatro anos, as coisas têm vida própria, e uma estirpe inteira vive cem anos de solidão.\n\nQual desses trechos te pegou? Me conta nos comentários 👇\n\nO link do livro está na bio.\n\nSegue @margemaberta para mais livros assim.\n\nMúsica: \"Al Andalus\" — Shane Ivers (CC BY 4.0) — https://www.silvermansound.com\n\n#CemAnosDeSolidão #livros #leitores #literatura #frasesinspiradoras #reflexão" },
+  { title: "Os miseráveis", author: "Victor Hugo (texto adaptado de Júlio Emílio Braz)", category: "Literatura Clássica", href: "https://link.amazon/B04B2ZwDa", publisher: "Principis", pages: "208 páginas", isbn: "9786555520811", cover: "https://m.media-amazon.com/images/I/41tVmaj+ffL._AC_SL1500_.jpg", copy: "Jean Valjean, um ex-presidiário em busca de redenção, o bispo que lhe dá uma segunda chance, Cosette, Javert, Gavroche e as barricadas de Paris — um romance sobre miséria, compaixão e justiça.", reel: "https://www.instagram.com/reel/DgvpTYGMqzz/", caption: "Jean Valjean passou 19 anos na prisão por roubar um pão. Solto, rejeitado por todos, ele encontra um bispo que lhe diz: \"você não pertence mais ao mal, mas ao bem\".\n\nÉ assim que começa Os miseráveis — um dos maiores romances do século XIX, sobre redenção, compaixão e justiça.\n\nEm Paris, entre Cosette, Javert, Gavroche e as barricadas, Victor Hugo pergunta: o que é a justiça, quando a miséria empurra um homem para o crime?\n\nQual desses trechos te pegou? Me conta nos comentários 👇\n\nO link do livro está na bio.\n\nSegue @margemaberta para mais livros assim.\n\nMúsica: \"Endings\" — Shane Ivers (CC BY 4.0) — https://www.silvermansound.com\n\n#OsMiseráveis #livros #leitores #literatura #frasesinspiradoras #reflexão" },
   { title: "Torto arado — Edição comemorativa", author: "Itamar Vieira Junior", category: "Literatura Brasileira", href: "https://link.amazon/B0fgY7u1I", publisher: "Todavia", pages: "280 páginas", isbn: "9786556927190", cover: "https://m.media-amazon.com/images/I/41R5UOW71zL._AC_SL1500_.jpg", copy: "Bibiana e Belonísia, duas irmãs no sertão da Bahia, a terra, o facão, a fé e a luta de uma família de trabalhadores rurais — um romance sobre terra, memória e resistência. Prêmio Jabuti 2020." },
-  { title: "A Cabeça do Santo", author: "Socorro Acioli", category: "Literatura Brasileira", href: "https://link.amazon/B03zYQAxv", publisher: "Companhia das Letras", pages: "176 páginas", isbn: "9788535923698", cover: "https://covers.openlibrary.org/b/isbn/9788535923698-L.jpg", copy: "Samuel chega a Candeia e encontra abrigo na cabeça inacabada de Santo Antônio, onde escuta pedidos de amor que vão mexer com a vida da cidade.", reel: "https://www.instagram.com/reel/Dgc8GoERUnu/" },
-  { title: "Memórias do subsolo", author: "Fiódor Dostoiévski", category: "Literatura Clássica", href: "https://link.amazon/B00qt7YW8", publisher: "Camelot Editora", pages: "160 páginas", isbn: "9786560950771", cover: "https://konektacommerce.nyc3.cdn.digitaloceanspaces.com/COVER_PACK/memorias-do-subsolo-364808-1.jpeg", copy: "Um homem doente, mau e desagradável confessa, do subsolo, por que não conseguiu se tornar nada: nem mau, nem bom, nem herói, nem inseto.", reel: "https://www.instagram.com/p/DgXjYcJG2dS/" },
-  { title: "O Diário de Anne Frank", author: "Anne Frank", category: "Literatura", href: "https://link.amazon/B0782JPLy", publisher: "Via Leitura", pages: "176 páginas", isbn: "9786587034652", cover: "https://img.travessa.com.br/livro/GR/3e/3e4c5b66-5464-4bfd-bc6d-9472c097381d.jpg", copy: "Escrito enquanto Anne vive escondida com a família, um diário que entrou para a história, feito de observações cotidianas, conflitos e perguntas.", reel: "https://www.instagram.com/reel/DgS1AgPIXl2/" },
+  { title: "A Cabeça do Santo", author: "Socorro Acioli", category: "Literatura Brasileira", href: "https://link.amazon/B03zYQAxv", publisher: "Companhia das Letras", pages: "176 páginas", isbn: "9788535923698", cover: "https://covers.openlibrary.org/b/isbn/9788535923698-L.jpg", copy: "Samuel chega a Candeia e encontra abrigo na cabeça inacabada de Santo Antônio, onde escuta pedidos de amor que vão mexer com a vida da cidade.", reel: "https://www.instagram.com/reel/Dgc8GoERUnu/", caption: "Depois de uma longa caminhada, Samuel chega a Candeia e encontra abrigo na cabeça inacabada de Santo Antônio. Ali, escuta pedidos de amor que vão mexer com a vida da cidade. \n\n📖 Em A cabeça do santo, Socorro Acioli mistura imaginação, humor e afeto com as privações e fragilidades de seus personagens.\n\n#livros #leitores #literatura #frasesinspiradoras #reflexão" },
+  { title: "Memórias do subsolo", author: "Fiódor Dostoiévski", category: "Literatura Clássica", href: "https://link.amazon/B00qt7YW8", publisher: "Camelot Editora", pages: "160 páginas", isbn: "9786560950771", cover: "https://konektacommerce.nyc3.cdn.digitaloceanspaces.com/COVER_PACK/memorias-do-subsolo-364808-1.jpeg", copy: "Um homem doente, mau e desagradável confessa, do subsolo, por que não conseguiu se tornar nada: nem mau, nem bom, nem herói, nem inseto.", reel: "https://www.instagram.com/p/DgXjYcJG2dS/", caption: "Uma confissão também é um modo de construir a própria imagem. \n\n📖 Em Memórias do subsolo, de Fiódor Dostoiévski, vale observar como justificativas e recuos acompanham as ideias do narrador. \n\n💭 Que detalhe da maneira de contar faria você desconfiar de uma voz?\n\n#livros #literatura #leitura #frasesinspiradoras #reflexão" },
+  { title: "O Diário de Anne Frank", author: "Anne Frank", category: "Literatura", href: "https://link.amazon/B0782JPLy", publisher: "Via Leitura", pages: "176 páginas", isbn: "9786587034652", cover: "https://img.travessa.com.br/livro/GR/3e/3e4c5b66-5464-4bfd-bc6d-9472c097381d.jpg", copy: "Escrito enquanto Anne vive escondida com a família, um diário que entrou para a história, feito de observações cotidianas, conflitos e perguntas.", reel: "https://www.instagram.com/reel/DgS1AgPIXl2/", caption: "📖 Um diário que entrou para a história, feito de observações cotidianas, conflitos e perguntas.\n\nEscrito enquanto Anne vive escondida com a família na esperança de sobreviver somente mais um dia!\n\n🔖 Salve esse post para voltar mais tarde.\n\n#livros #literatura #leitores #frasesereflexões #leitura" },
   { title: "Flores para Algernon", author: "Daniel Keyes (tradução de Luisa Geisler)", category: "Ficção Científica", href: "https://link.amazon/B06YiOBtf", publisher: "Aleph", pages: "288 páginas", isbn: "9788576573937", cover: "https://m.media-amazon.com/images/I/51kQhhwNCpL._AC_SL1500_.jpg", copy: "Charlie Gordon, um homem com deficiência intelectual, passa por uma cirurgia experimental que multiplica sua inteligência — e descobre que saber mais nem sempre é viver melhor. Prêmio Nebula 1966." },
   { title: "O Livro dos 5 Anéis — Edição de Luxo Almofadada", author: "Miyamoto Musashi (tradução de Fábio Kataoka)", category: "Literatura Clássica", href: "https://link.amazon/B065G5F28", publisher: "Editora Garnier", pages: "96 páginas", isbn: "9786584956599", cover: "https://m.media-amazon.com/images/I/414MRobbvqL._AC_SL1500_.jpg", copy: "Em 1645, o samurai invicto Miyamoto Musashi escreveu, numa caverna, o tratado de estratégia que atravessou quatro séculos: cinco livros — Terra, Água, Fogo, Vento e Vazio — sobre vencer fora e dentro de si." },
   { title: "O sol é para todos", author: "Harper Lee (tradução de Beatriz Horta)", category: "Literatura Estrangeira", href: "https://link.amazon/B04Ql3imr", publisher: "José Olympio", pages: "352 páginas", isbn: "9788503013727", cover: "https://m.media-amazon.com/images/I/51+QcGEG7mL._AC_SL1500_.jpg", copy: "Maycomb, Alabama, anos 1930: pelos olhos de Scout, uma menina de seis anos, acompanhamos seu pai, o advogado Atticus Finch, defender Tom Robinson, um homem negro acusado injustamente — e uma infância que se despede da inocência. Prêmio Pulitzer 1961." },
@@ -105,34 +105,14 @@ if (catalog && searchInput && categorySelect && categoryChips && bookGrid) {
         escapeHtml(category) + ' <span class="category-count">' + count + '</span></button>';
     }).join("");
 
-  function cardMarkup(book) {
+  function cardMarkup(book, index) {
     const title = escapeHtml(book.title);
     const hasReel = Boolean(book.reel);
-    const reelUrl = hasReel ? escapeHtml(book.reel) : "";
-    const coverSlide = '<a class="book-cover" href="' + escapeHtml(book.href) + '" target="_blank" rel="noopener noreferrer" aria-label="Ver ' + title + ' na Amazon">' +
-      '<img loading="lazy" src="' + escapeHtml(book.cover) + '" alt="Capa de ' + title + '">' +
-      '</a>';
-    const reelSlide = hasReel ?
-      '<div class="book-reel" data-reel="' + reelUrl + '" data-loaded="false">' +
-      '<p class="book-reel-placeholder">Assista ao reel deste livro no Instagram</p>' +
-      '<a class="book-reel-link" href="' + reelUrl + '" target="_blank" rel="noopener noreferrer">Ver no Instagram</a>' +
-      '</div>' : "";
-    const arrows = hasReel ?
-      '<button type="button" class="book-media-arrow book-media-prev" data-media-prev aria-label="Mídia anterior">‹</button>' +
-      '<button type="button" class="book-media-arrow book-media-next" data-media-next aria-label="Próxima mídia">›</button>' : "";
-    const dots = hasReel ?
-      '<div class="book-media-dots" role="group" aria-label="Mídias de ' + title + '">' +
-      '<button type="button" class="book-media-dot is-active" data-media-dot="0" aria-label="Ver capa"></button>' +
-      '<button type="button" class="book-media-dot" data-media-dot="1" aria-label="Ver reel"></button>' +
-      '</div>' : "";
     return '<article class="book-card">' +
-      '<div class="book-media' + (hasReel ? ' has-reel' : '') + '" data-media>' +
-      '<div class="book-media-track">' +
-      '<div class="book-media-slide is-active" data-slide="0">' + coverSlide + '</div>' +
-      (hasReel ? '<div class="book-media-slide" data-slide="1">' + reelSlide + '</div>' : '') +
-      arrows +
-      '</div>' + dots +
-      '</div>' +
+      '<button type="button" class="book-cover" data-open-book="' + index + '" aria-label="Abrir detalhes de ' + title + '">' +
+      '<img loading="lazy" src="' + escapeHtml(book.cover) + '" alt="Capa de ' + title + '">' +
+      (hasReel ? '<span class="book-reel-badge">▶ Reel</span>' : '') +
+      '</button>' +
       '<div class="book-info"><p class="book-category">' + escapeHtml(book.category) + '</p>' +
       '<h2>' + title + '</h2><p class="book-author">' + escapeHtml(book.author) + '</p>' +
       (book.publisher && book.pages && book.isbn ? '<p class="book-edition">' + escapeHtml(book.publisher) + ' · ' + escapeHtml(book.pages) + ' · ISBN ' + escapeHtml(book.isbn) + '</p>' : '') +
@@ -143,13 +123,15 @@ if (catalog && searchInput && categorySelect && categoryChips && bookGrid) {
 
   function applyFilters() {
     const query = normalize(searchInput.value.trim());
-    const shownBooks = books.filter((book) => {
-      const matchesQuery = !query || normalize([book.title, book.author, book.category, book.publisher, book.pages, book.isbn, book.copy].filter(Boolean).join(" ")).includes(query);
-      const matchesCategory = state.category === "all" || book.category === state.category;
-      return matchesQuery && matchesCategory;
-    });
+    const shownBooks = books
+      .map((book, index) => ({ book, index }))
+      .filter(({ book }) => {
+        const matchesQuery = !query || normalize([book.title, book.author, book.category, book.publisher, book.pages, book.isbn, book.copy].filter(Boolean).join(" ")).includes(query);
+        const matchesCategory = state.category === "all" || book.category === state.category;
+        return matchesQuery && matchesCategory;
+      });
 
-    bookGrid.innerHTML = shownBooks.map(cardMarkup).join("");
+    bookGrid.innerHTML = shownBooks.map(({ book, index }) => cardMarkup(book, index)).join("");
     bookGrid.querySelectorAll(".book-cover img").forEach((image) => {
       image.addEventListener("error", () => {
         const fallback = document.createElement("span");
@@ -189,7 +171,11 @@ if (catalog && searchInput && categorySelect && categoryChips && bookGrid) {
     const width = frame.clientWidth;
     if (!width) return;
     const factor = frame.dataset.reelUrl.includes("/p/") ? 1.3 : 1.78;
-    frame.style.height = Math.round(170 + width * factor) + "px";
+    let height = Math.round(170 + width * factor);
+    if (window.innerWidth > 700) {
+      height = Math.min(height, Math.round(window.innerHeight * 0.86));
+    }
+    frame.style.height = height + "px";
   }
 
   function loadReel(media) {
@@ -216,7 +202,7 @@ if (catalog && searchInput && categorySelect && categoryChips && bookGrid) {
   window.addEventListener("resize", () => {
     clearTimeout(reelResizeTimer);
     reelResizeTimer = setTimeout(() => {
-      bookGrid.querySelectorAll(".book-reel-frame").forEach(sizeReelFrame);
+      document.querySelectorAll(".book-reel-frame").forEach(sizeReelFrame);
     }, 150);
   });
 
@@ -228,19 +214,111 @@ if (catalog && searchInput && categorySelect && categoryChips && bookGrid) {
     if (index === 1) loadReel(media);
   }
 
-  bookGrid.addEventListener("click", (event) => {
-    const media = event.target.closest("[data-media]");
-    if (!media) return;
-    const slides = media.querySelectorAll("[data-slide]");
-    if (slides.length < 2) return;
-    const current = Array.from(slides).findIndex((slide) => slide.classList.contains("is-active"));
-    if (event.target.closest("[data-media-prev]")) {
-      showSlide(media, (current - 1 + slides.length) % slides.length);
-    } else if (event.target.closest("[data-media-next]")) {
-      showSlide(media, (current + 1) % slides.length);
-    } else if (event.target.closest("[data-media-dot]")) {
-      showSlide(media, Number(event.target.closest("[data-media-dot]").dataset.mediaDot));
+  let popupOverlay = null;
+  let popupTrigger = null;
+
+  function closeBookPopup() {
+    if (!popupOverlay) return;
+    popupOverlay.remove();
+    popupOverlay = null;
+    document.body.style.overflow = "";
+    if (popupTrigger) {
+      popupTrigger.focus();
+      popupTrigger = null;
     }
+  }
+
+  function openBookPopup(book, trigger) {
+    closeBookPopup();
+    popupTrigger = trigger || null;
+    const title = escapeHtml(book.title);
+    const hasReel = Boolean(book.reel);
+    const startSlide = hasReel ? 1 : 0;
+    const coverSlide = '<div class="book-popup-cover"><img src="' + escapeHtml(book.cover) + '" alt="Capa de ' + title + '"></div>';
+    const reelSlide = hasReel ?
+      '<div class="book-reel" data-reel="' + escapeHtml(book.reel) + '" data-loaded="false">' +
+      '<p class="book-reel-placeholder">Assista ao reel deste livro no Instagram</p>' +
+      '<a class="book-reel-link" href="' + escapeHtml(book.reel) + '" target="_blank" rel="noopener noreferrer">Ver no Instagram</a>' +
+      '</div>' : "";
+    const arrows = hasReel ?
+      '<button type="button" class="book-media-arrow book-media-prev" data-media-prev aria-label="Mídia anterior">‹</button>' +
+      '<button type="button" class="book-media-arrow book-media-next" data-media-next aria-label="Próxima mídia">›</button>' : "";
+    const dots = hasReel ?
+      '<div class="book-media-dots" role="group" aria-label="Mídias de ' + title + '">' +
+      '<button type="button" class="book-media-dot" data-media-dot="0" aria-label="Ver capa"></button>' +
+      '<button type="button" class="book-media-dot" data-media-dot="1" aria-label="Ver reel"></button>' +
+      '</div>' : "";
+    const captionHtml = book.caption ?
+      '<div class="book-popup-caption">' + escapeHtml(book.caption).replace(/\n/g, "<br>") + '</div>' :
+      (book.copy ? '<p class="book-popup-copy">' + escapeHtml(book.copy) + '</p>' : "");
+
+    const overlay = document.createElement("div");
+    overlay.className = "book-popup-overlay";
+    overlay.innerHTML =
+      '<div class="book-popup" role="dialog" aria-modal="true" aria-label="Detalhes de ' + title + '">' +
+      '<button type="button" class="book-popup-close" data-popup-close aria-label="Fechar">×</button>' +
+      '<div class="book-popup-media" data-media>' +
+      '<div class="book-media-track">' +
+      '<div class="book-media-slide" data-slide="0">' + coverSlide + '</div>' +
+      (hasReel ? '<div class="book-media-slide" data-slide="1">' + reelSlide + '</div>' : '') +
+      arrows +
+      '</div>' + dots +
+      '</div>' +
+      '<div class="book-popup-info">' +
+      '<p class="book-category">' + escapeHtml(book.category) + '</p>' +
+      '<h2>' + title + '</h2>' +
+      '<p class="book-author">' + escapeHtml(book.author) + '</p>' +
+      (book.publisher && book.pages && book.isbn ? '<p class="book-edition">' + escapeHtml(book.publisher) + ' · ' + escapeHtml(book.pages) + ' · ISBN ' + escapeHtml(book.isbn) + '</p>' : '') +
+      captionHtml +
+      '<a class="book-amazon" href="' + escapeHtml(book.href) + '" target="_blank" rel="noopener noreferrer">Comprar na Amazon</a>' +
+      '</div>' +
+      '</div>';
+
+    overlay.addEventListener("click", (event) => {
+      if (event.target === overlay || event.target.closest("[data-popup-close]")) {
+        closeBookPopup();
+        return;
+      }
+      const media = overlay.querySelector("[data-media]");
+      const slides = media.querySelectorAll("[data-slide]");
+      if (slides.length < 2) return;
+      const current = Array.from(slides).findIndex((slide) => slide.classList.contains("is-active"));
+      if (event.target.closest("[data-media-prev]")) {
+        showSlide(media, (current - 1 + slides.length) % slides.length);
+      } else if (event.target.closest("[data-media-next]")) {
+        showSlide(media, (current + 1) % slides.length);
+      } else if (event.target.closest("[data-media-dot]")) {
+        showSlide(media, Number(event.target.closest("[data-media-dot]").dataset.mediaDot));
+      }
+    });
+
+    document.body.appendChild(overlay);
+    popupOverlay = overlay;
+    document.body.style.overflow = "hidden";
+
+    const popupCoverImg = overlay.querySelector(".book-popup-cover img");
+    if (popupCoverImg) {
+      popupCoverImg.addEventListener("error", () => {
+        const fallback = document.createElement("span");
+        fallback.className = "cover-missing";
+        fallback.textContent = "Capa indisponível";
+        popupCoverImg.replaceWith(fallback);
+      }, { once: true });
+    }
+
+    showSlide(overlay.querySelector("[data-media]"), startSlide);
+    overlay.querySelector("[data-popup-close]").focus();
+  }
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && popupOverlay) closeBookPopup();
+  });
+
+  bookGrid.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-open-book]");
+    if (!button) return;
+    const book = books[Number(button.dataset.openBook)];
+    if (book) openBookPopup(book, button);
   });
 
   applyFilters();
